@@ -1,0 +1,8 @@
+{
+  "builds": [
+    { "src": "sms/wsgi.py", "use": "@vercel/python" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "sms/wsgi.py" }
+  ]
+}
